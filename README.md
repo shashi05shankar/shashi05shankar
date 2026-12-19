@@ -14,14 +14,18 @@ I work where machine learning meets operations research: models that predict, op
 
 ## More work
 
-- [End-to-end fraud detection MLOps](https://github.com/shashi05shankar/end-to-end-fraud-detection-mlops): MLflow, FastAPI, drift monitoring, Docker and Nginx load balancing
-- - [Visual anomaly detection](https://github.com/shashi05shankar/visual-anomaly-detection): PaDiM on frozen ResNet-18, 0.938 image AUROC across 15 MVTec AD categories
-  - - [Cold-start recommender](https://github.com/shashi05shankar/cold-start-recommender): 4.6x Recall@10 over a collaborative-only baseline
-    - - [Ad campaign causal impact](https://github.com/shashi05shankar/ad-campaign-causal-impact): causal analysis of a 588K-user randomized A/B test
-     
-      - ## Toolbox
-     
-    - **ML/AI:** PyTorch, scikit-learn, XGBoost, LightGBM, Hugging Face, PEFT/LoRA, LangGraph, FAISS
-    - **Optimization:** Gurobi, MILP, stochastic programming
+- [Customer lifetime value and segmentation](https://github.com/shashi05shankar/customer-lifetime-value-segmentation): SQL marts, RFM, K-Means and a BG/NBD + Gamma-Gamma CLV model on 1.07M retail transactions, validated on a 12-month holdout
+- - [Bank churn MLOps](https://github.com/shashi05shankar/bank-churn-mlops): leakage-free training, MLflow registry with gated promotion and rollback, FastAPI serving, drift monitoring
+  - - [End-to-end fraud detection MLOps](https://github.com/shashi05shankar/end-to-end-fraud-detection-mlops): MLflow, FastAPI, drift monitoring, Docker and Nginx load balancing
+    - - [Visual anomaly detection](https://github.com/shashi05shankar/visual-anomaly-detection): PaDiM on frozen ResNet-18, 0.938 image AUROC across 15 MVTec AD categories
+      - - [Cold-start recommender](https://github.com/shashi05shankar/cold-start-recommender): 4.6x Recall@10 over a collaborative-only baseline
+        - - [Ad campaign causal impact](https://github.com/shashi05shankar/ad-campaign-causal-impact): causal analysis of a 588K-user randomized A/B test
+         
+          - ## Toolbox
+         
+        - **ML/AI:** PyTorch, scikit-learn, XGBoost, LightGBM, Hugging Face, PEFT/LoRA, LangGraph, FAISS
+      - **Optimization:** Gurobi, MILP, stochastic programming
     - **Data/Eng:** Python, SQL, pandas, FastAPI, Streamlit, Docker, MLflow, pytest
-    - 
+  - ## Connect
+- [LinkedIn](https://www.linkedin.com/in/shashi-shankar-2b0009195/)
+- 
